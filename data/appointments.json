@@ -1,0 +1,14 @@
+[
+  {
+    "appointment_id": "APT-0001",
+    "patient_id": "P-101",
+    "patient_name": "Aarav Sharma",
+    "doctor_id": "D-01",
+    "doctor": "Meera Shah",
+    "specialty": "Cardiology",
+    "room": "Consultation Room 12",
+    "date": "2026-12-28",
+    "time": "10:30",
+    "status": "Booked"
+  }
+]

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "day-10-hospital-appointment-booking"
+version = "1.0.0"
+description = "OOP-based hospital appointment booking demo"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+hospital-booking = "hospital_booking.manager:run_demo"
+
+[tool.setuptools.packages.find]
+include = ["hospital_booking*"]

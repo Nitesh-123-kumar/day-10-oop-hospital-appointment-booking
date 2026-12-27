@@ -1,0 +1,12 @@
+{
+  "hospital_name": "CityCare Hospital",
+  "default_consultation_minutes": 20,
+  "allowed_specialties": [
+    "Cardiology",
+    "Neurology",
+    "Orthopedics",
+    "Dermatology",
+    "Pediatrics"
+  ],
+  "data_file": "data/appointments.json"
+}
